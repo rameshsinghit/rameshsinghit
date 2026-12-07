@@ -1,49 +1,39 @@
-# Ramesh Singh 👋
+# Hi, I'm Ramesh Singh 👋
 
-**Application Support Engineer | Linux & SQL Specialist | Automation Enthusiast**
+**SOC Analyst | SIEM | Incident Response | Threat Detection**
 
-I am an Application Support Engineer with over 3.8 years of experience in managing high-availability production environments. I specialize in Linux/Unix administration, SQL-based troubleshooting, and Incident Management following the ITIL framework. I have a proven track record of maintaining 98%+ SLA compliance for critical P1/P2 incidents.
+4+ years in 24×7 SOC environments. Immediate joiner, open to L1/L2 SOC roles.
 
----
+## 💼 Experience
 
-### 🛠 Technical Skills
+**SOC Analyst** | Axisweb Soft Technology Pvt. Ltd. | July 2022 – Nov 2026
 
-| Category | Skills |
-| :--- | :--- |
-| **Operating Systems** | Linux (RHEL, Ubuntu), Unix, Windows |
-| **Monitoring & Tools** | Grafana, Control-M, Postman (API Testing), PuTTY, WinSCP |
-| **Databases** | Oracle, SQL (Joins, Subqueries), PL/SQL |
-| **Scripting** | Shell Scripting (Bash), awk, sed, grep, crontab |
-| **ITSM & Support** | ServiceNow, SapphireIMS, Production Support, Application Support, Incident & Problem Management, Change Management (ITIL Framework), SLA Management, Batch Job         Monitoring, Log Analysis, (RCA), Ticket Handling (P1–P3), Deployment Support, 24×7  |
+- Monitored and triaged security alerts in a 24×7 SOC using ArcSight ESM and Splunk, prioritizing by severity and business impact.
+- Investigated brute-force, phishing, and suspicious-login incidents by correlating firewall, VPN, IDS/IPS, proxy, and endpoint logs.
+- Analyzed Windows Event Logs and Linux authentication logs to identify failed logins, privilege misuse, and anomalous behavior.
+- Performed deep-dive searches in ArcSight Logger to reconstruct attack timelines and support root-cause analysis.
+- Validated suspicious IPs, domains, URLs, and file hashes using threat intelligence, and escalated confirmed threats to L2/L3.
+- Documented false positives to reduce alert noise.
+- Monitored ArcSight SmartConnector health and reported log-source failures.
+- Mapped activity to MITRE ATT&CK and supported basic threat hunting.
+- Managed incident tickets in ServiceNow and Jira while maintaining SLA compliance.
+- Prepared shift handover and daily SOC reports.
 
----
-
-### 💼 Professional Experience
-
-#### **Application Support Engineer | Satyam Auto Components Pvt. Ltd.**
-*May 2023 – Present*
-- **Production Monitoring:** Proactively monitoring Linux/Unix servers and business-critical applications in 24/7 environments using Grafana and Control-M.
-- **Incident Management:** Managing the full lifecycle of P1/P2/P3 incidents and resolving tickets within defined SLAs.
-- **Automation:** Developed and deployed custom Shell scripts for health checks and **log monitoring**, reducing manual effort by 30%.
-- **API & Deployment Support:** Validate application functionality using Postman (basic) and assist infrastructure teams during patching and deployment activities.
-- **System Administration Support:** Use shell scripts to manage user accounts, monitor disk usage (LVM basics),and perform automated log rotation.
-- **Root Cause Analysis:** Spearheading RCA for complex issues and implementing permanent fixes through SQL optimization and automated task scheduling.
-
-#### **Technical Support Engineer | Aforeserve.com Limited**
-*June 2022 – March 2023*
-- **OS Management:** Managed installation and troubleshooting of Windows 10/11 and Linux-based systems for 100+ users.
-- **Technical Support:** Resolved L1/L2 queries related to system crashes and application performance.
-- **Network Support:** Handled LAN/WAN, VPN, and connectivity issues.
-- **User Admin:** Managed user access and permissions via Active Directory.
-- **Ticketing:** Maintained high SLA compliance using ticketing tools.
+## 🔐 Skills
+- **SIEM:** ArcSight ESM, ArcSight Logger, Splunk
+- **Analysis:** IOC analysis, phishing analysis, brute-force investigation
+- **Logs:** Windows Event Logs, Linux auth logs
+- **Frameworks:** MITRE ATT&CK, Cyber Kill Chain, NIST IR lifecycle
+- **Ticketing:** ServiceNow, Jira
 ---
 
 ### 🎓 Education
+- **Master of Computer Applications (MCA) | Mangalayatan University (Distance Mode) | 2025
 - **Bachelor's Degree** — Magadh University (Graduated 2017)
 
 ---
 
 ### 📫 Contact Details
 - 💼 **LinkedIn:** [linkedin.com/in/rameshsinghit](https://www.linkedin.com/in/rameshsinghit)
-- 📧 **Email:** [rameshit1616@gmail.com](mailto:rameshit1616@gmail.com)
+- 📧 **Email:** [rameshsingh.tech@yahoo.com](mailto:rameshsingh.tech@yahoo.com)
 - 📍 **Location:** Gurgaon, India
